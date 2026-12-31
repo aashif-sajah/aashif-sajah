@@ -2,6 +2,10 @@
 
 ### Entrepreneur | Software & AI Automation Developer | Growth Consultant
 
+🌐 **[aashifbuilds.me](https://aashifbuilds.me/)** · I help fitness coaches get visible on LinkedIn and Instagram, and answer the people who message them.
+
+[LinkedIn](https://www.linkedin.com/in/aashif-sajah) · [Instagram](https://www.instagram.com/aashifbuilds)
+
 I build **AI-powered business systems, digital products, automation workflows, SaaS applications, and growth-focused web experiences**.
 
 My work sits at the intersection of:
